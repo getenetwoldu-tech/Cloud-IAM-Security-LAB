@@ -12,8 +12,8 @@ This project focuses on enterprise network security, perimeter defense, and inst
 ## Implementation Roadmap & Evidence
 1. **Sandbox & SCP Navigation:** Handled explicit organization-level denies on custom VPC creation by securing default network architecture.
    * **Evidence (SCP Guardrail Enforcement):**
-   * ![SCP VPC Denial](scp-vpc-denial.png)
+ * ![SCP VPC Denial](scp-vpc-denial_aws.png)
 
 2. **EC2 Deployment (`i-0dc3ac2f09421b297`):** Launched a secure, least-privilege instance in the N. Virginia (`us-east-1`) region.
    * **Evidence (Successful Instance Launch):**
-   * ![EC2 Success Launch](ec2-success-launch.png)
+ * ![EC2 Success Launch](ec2-success-launch_aws.png)

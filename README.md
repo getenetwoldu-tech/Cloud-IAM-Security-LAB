@@ -1,36 +1,58 @@
-# Cloud IAM & Security Engineering Lab
 
-Hands-on enterprise security and Identity & Access Management (IAM) laboratories demonstrating least-privilege policy engineering, cross-cloud federation, and automated identity governance workflows across AWS and Microsoft Azure.
+# AWS Cloud & IAM Security Lab
 
----
+Hands-on AWS projects focused on cloud engineering, Identity and Access Management (IAM), cloud security, infrastructure monitoring, and automation.
 
-## Repository Overview
-This repository serves as a portfolio of production-aligned security implementations. Each lab is structured to solve common enterprise identity challenges—ranging from cloud-native permission boundaries to automated lifecycle provisioning and multi-region network hardening.
+## About This Repository
 
----
+This portfolio documents my practical AWS experience through the Per Scholas AWS re/Start program and independent cloud security labs.
 
-## Laboratory Architecture & Structure
+My goal is to build, secure, monitor, automate, and troubleshoot AWS environments while applying least-privilege security principles.
 
-| Module | Focus Area | Key Technologies & Concepts |
-| :--- | :--- | :--- |
-| **`project-1-aws-iam`** | AWS Least-Privilege IAM | Custom IAM policies, permission boundaries, resource-based policies, and automated validation scripts. |
-| **`project-2-azure-entra-id`** | Azure Entra ID Governance | Conditional Access policies, role-based access control (RBAC), and group-based licensing management. |
-| **`project-3-sailpoint-entra-iga`** | Identity Governance & Administration | SailPoint IGA integration with Microsoft Entra ID, automated access requests, and certification campaigns. |
-| **`project-4-enterprise-iam-lifecycle`** | Provisioning & Automation | SCIM provisioning, identity lifecycle workflows, and parameterized PowerShell/Python scripts. |
-| **`project-encryption-kms-secrets`** | Cryptographic Controls | AWS KMS key management, customer-managed keys (CMKs), secret rotation, and secure parameter storage. |
-| **`project-storage-s3-security`** | Cloud Storage Hardening | S3 bucket policies, public access blocking, object encryption enforcement, and CloudTrail auditing. |
-| **`project-vpc-network-hardening`** | Network Segmentation | Custom VPCs, public/private subnets, security groups, network ACLs, and flow log analysis. |
+## Existing AWS Labs
 
----
+| Project | Technologies & Skills | Status |
+|---|---|---|
+| [AWS IAM](project-1-aws-iam/) | RBAC, ABAC, IAM policies, permission boundaries | In progress |
+| [S3 Storage Security](project-storage-s3-security/) | Bucket policies, encryption, public access protection | Partially implemented |
+| [KMS & Secrets Manager](project-encryption-kms-secrets/) | Encryption, secrets management, IAM guardrails | Sandbox restricted |
+| [VPC Network Hardening](project-vpc-network-hardening/) | EC2, VPC, security groups, network security | Partially implemented |
 
-## Core Engineering Competencies
-* **Identity & Access Management:** RBAC/ABAC models, enterprise directory federation (SAML/SCIM), and least-privilege policy design.
-* **Governance & Automation:** Identity lifecycle management, access reviews, and script-driven auditing workflows using PowerShell and Python.
-* **Multi-Cloud Security:** Infrastructure hardening, logging configuration, and perimeter defense across AWS and Azure environments.
+## Flagship Project Roadmap
 
----
+### Project 1: Least-Privilege IAM & CloudTrail
+- Custom IAM policies
+- Least-privilege access
+- S3 resource-level permissions
+- CloudTrail security auditing
+- Access validation and troubleshooting
 
-## Quick Navigation & Usage
-Each project folder contains its own configuration files, scripts, and a detailed local `README.md` outlining objectives, step-by-step implementation, and verification steps. 
+### Project 2: Segmented VPC + EC2 + CloudWatch
+- Public and private subnets
+- Route tables and security groups
+- Linux and EC2 administration
+- CloudWatch monitoring and alarms
+- Network connectivity testing
 
-git clone https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB.git
+### Project 3: Python Lambda + EventBridge Reporter
+- Python and Boto3
+- AWS Lambda
+- EventBridge Scheduler
+- Automated security reporting
+- CloudWatch Logs and error handling
+
+## Technical Focus
+
+- Cloud Engineering
+- Identity and Access Management
+- Cloud Security
+- Linux Administration
+- Network Security
+- Python and AWS Automation
+- Security Monitoring and Troubleshooting
+
+## Lab Standards
+
+Each project will document its architecture, implementation steps, security controls, test results, limitations, and resource cleanup.
+
+All projects are conducted in authorized training environments using synthetic data and sanitized implementation evidence.
