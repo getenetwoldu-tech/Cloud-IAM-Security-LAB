@@ -18,11 +18,11 @@ Configured an enterprise-grade secure Amazon S3 storage bucket enforcing strict 
 
 * Created an Amazon S3 general-purpose storage bucket named `secure-audit-lab-devops-gw` in the `us-west-2` region, configuring it with object ownership set to ACLs disabled (Bucket Owner Enforced) for modern IAM-based access control.
 
-![Secure S3 Bucket Configuration](images/s3-buckect-list.png)
+![S3 Bucket List](images/s3-bucket-list_aws.png)
 
 * Successfully implemented and verified a custom JSON bucket policy that enforces secure HTTPS transport (`aws:SecureTransport: false`) while maintaining strict public access blocks.
 
-![Enforced TLS Bucket Policy](images/s3-bucket-policy.png.png)
+![S3 Bucket Policy](images/s3-bucket-policy_aws.png)
 
 ```json
 {
