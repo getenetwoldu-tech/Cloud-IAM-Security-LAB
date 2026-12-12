@@ -27,6 +27,13 @@ kms:CreateKey action.
 
 Key creation was not completed.
 
+#### Implementation Evidence
+
+![Redacted AWS KMS AccessDeniedException](./kms-review-keys.png)
+
+*Figure 1: AWS KMS key creation denied because the sandbox IAM identity lacked the required `kms:CreateKey` permission. AWS account and identity information have been redacted.*
+
+
 ### 2. Secrets Manager
 
 Explored key-value secret configuration and
