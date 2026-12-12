@@ -1,23 +1,55 @@
-# AWS KMS & Secrets Management & Security Boundaries Lab
+# AWS KMS & Secrets Manager Security Lab
 
-## Project Overview
-Designed and implemented an enterprise-grade data protection framework using AWS Key Management Service (KMS) and AWS Secrets Manager, while evaluating security guardrails and IAM permission boundaries in a restricted sandbox environment.
+**Status: Sandbox restricted — partially completed**
 
----
+## Project Objective
 
-## Architecture & Security Controls Implemented
-* **Customer Managed Keys (CMKs) vs. AWS-Managed Keys:** Analyzed encryption key hierarchies. Encountered sandbox Service Control Policy (SCP) restrictions (`kms:CreateKey` and `secretsmanager:CreateSecret` access denied), highlighting the importance of least-privilege identity boundaries and organizational guardrails.
-* **Secrets Lifecycle Management Strategy:** Architected a secure model for storing database credentials (`prod/database/credentials`) using encryption-at-rest defaults to eliminate hardcoded credentials in source code.
-* **Security Boundary Handling:** Documented how cloud security engineers handle explicit permission denials by leveraging pre-configured AWS-managed infrastructure and alternative parameter stores.
+Explore AWS encryption, secrets management, and
+IAM permission enforcement in a restricted
+AWS training environment.
 
----
+## AWS Services
 
-## Implementation Screenshots
+- AWS Key Management Service (KMS)
+- AWS Secrets Manager
+- AWS Identity and Access Management (IAM)
 
-### 1. KMS Key Configuration & Sandbox Policy Evaluation
-*Attempted to configure a Customer Managed Key (CMK) with symmetric encryption, revealing organizational IAM boundary restrictions:*
-![KMS Review & Error Handling](../project-encryption-kms-secrets/kms-review-key.png)
+## Implementation and Findings
 
-### 2. Secrets Manager Setup & Parameter Design
-*Configured encrypted key/value pairs for database credentials protected by AWS-managed default encryption:*
-![Secrets Manager Setup](../project-encryption-kms-secrets/secrets-manager-create.png)
+### 1. KMS Key Configuration
+
+Attempted to create a symmetric customer-managed
+KMS key.
+
+The request returned an AccessDeniedException
+because no identity-based policy allowed the
+kms:CreateKey action.
+
+Key creation was not completed.
+
+### 2. Secrets Manager
+
+Explored key-value secret configuration and
+selected the default AWS-managed encryption key.
+
+Successful secret creation and retrieval have
+not yet been verified.
+
+## Security Lessons Learned
+
+- Apply the principle of least privilege.
+- Avoid hardcoding passwords in source code.
+- Never publish credentials in screenshots.
+- Respect sandbox permission restrictions.
+- Investigate AccessDenied errors before
+  requesting additional permissions.
+
+## Next Steps
+
+- Create a customer-managed KMS key in an
+  authorized environment.
+- Store synthetic credentials in Secrets Manager.
+- Validate authorized and unauthorized access.
+- Review relevant CloudTrail events.
+- Capture sanitized implementation evidence.
+- Remove lab resources after testing.
