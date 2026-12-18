@@ -1,4 +1,3 @@
-
 #!/bin/bash
 # Project: Harbor View AWS Cloud Infrastructure
 # Author: Getenet Woldu
