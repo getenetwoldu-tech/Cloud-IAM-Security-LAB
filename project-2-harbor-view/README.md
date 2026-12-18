@@ -374,42 +374,45 @@ These metrics provided supporting evidence of failure detection, instance replac
 
 ## 16. Project Evidence
 
-Screenshots and technical documentation are organized into the following categories:
+The following implementation evidence was captured during the actual AWS lab. Screenshots have been organized, cropped, and redacted for public documentation.
 
-- Networking and VPC configuration
-- Security groups and IAM
-- Amazon RDS deployment
-- EC2 launch template configuration
-- Application Load Balancer
-- EC2 Auto Scaling
-- Infrastructure validation
-- Failure simulation and recovery
-- CloudWatch monitoring
+| Category | Implementation Evidence |
+|---|---|
+| 01 — Networking | [View Evidence](./screenshots/01-networking/) |
+| 02 — Security | [View Evidence](./screenshots/02-security/) |
+| 03 — Database | [View Evidence](./screenshots/03-database/) |
+| 04 — Compute | [View Evidence](./screenshots/04-compute/) |
+| 05 — Load Balancing | [View Evidence](./screenshots/05-load-balancing/) |
+| 06 — Auto Scaling | [View Evidence](./screenshots/06-auto-scaling/) |
+| 07 — Validation | [View Evidence](./screenshots/07-validation/) |
+| 08 — Failure Recovery | [View Evidence](./screenshots/08-failure-recovery/) |
+| 09 — Monitoring | [View Evidence](./screenshots/09-monitoring/) |
+
+**Total documented screenshots:** 33
+
+[View Complete AWS Implementation Evidence](./screenshots/)
+
 
 ## 17. Repository Structure
 
 ```text
 project-2-harbor-view/
 ├── README.md
-├── architecture/
-├── screenshots/
-│   ├── 01-networking/
-│   ├── 02-security/
-│   ├── 03-database/
-│   ├── 04-compute/
-│   ├── 05-load-balancing/
-│   ├── 06-auto-scaling/
-│   ├── 07-validation/
-│   ├── 08-failure-recovery/
-│   └── 09-monitoring/
-├── scripts/
-│   └── user-data.sh
-└── docs/
-    ├── deployment.md
-    ├── troubleshooting.md
-    ├── validation-testing.md
-    └── cleanup.md
+└── screenshots/
+    ├── README.md
+    ├── 01-networking/
+    ├── 02-security/
+    ├── 03-database/
+    ├── 04-compute/
+    ├── 05-load-balancing/
+    ├── 06-auto-scaling/
+    ├── 07-validation/
+    ├── 08-failure-recovery/
+    └── 09-monitoring/
 ```
+
+Each evidence directory contains sanitized implementation screenshots and descriptive documentation.
+
 
 ## 18. Production Improvement Opportunities
 
