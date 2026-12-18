@@ -192,22 +192,37 @@ Result:
 
 This validated network-level connectivity. Authenticated SQL queries and application-to-database integration were outside the completed test scope.
 
-## 9. EC2 Launch Template
+## 9. Automated EC2 Provisioning
+
+### Launch Template Configuration
 
 | Configuration | Value |
 |---|---|
 | Launch Template | harbor-web-template |
+| Version | 1 |
 | Operating System | Amazon Linux 2023 |
 | Instance Type | t3.micro |
 | Web Server | Apache HTTP Server |
 | Storage | Encrypted gp3 EBS |
 | IAM Role | HarborWebServerRole |
-| IMDSv2 | Required |
-| Health Endpoint | /health |
+| Instance Metadata | IMDSv2 Required |
+| Health Check Endpoint | /health |
 
-A Bash user-data script automated Apache installation, web page deployment, health endpoint creation, and service startup.
+The EC2 launch template uses a Bash user-data script to automatically configure Amazon Linux 2023 web servers.
 
-This provided consistent provisioning for both initial and replacement instances.
+The script performs the following operations:
+
+- Installs the Apache HTTP server.
+- Deploys the Harbor View HTML webpage.
+- Displays the instance hostname for server identification.
+- Creates the `/health` endpoint for ALB health checks.
+- Enables and starts the Apache service.
+- Supports consistent provisioning of replacement EC2 instances.
+
+[View Bash User-Data Script](./scripts/user-data.sh)
+
+The published script was recovered from the original AWS launch template. Documentation comments were added without changing its operational commands.
+
 
 ## 10. Application Load Balancer
 
@@ -398,6 +413,8 @@ The following implementation evidence was captured during the actual AWS lab. Sc
 ```text
 project-2-harbor-view/
 ├── README.md
+├── scripts/
+│   └── user-data.sh
 └── screenshots/
     ├── README.md
     ├── 01-networking/
@@ -411,7 +428,7 @@ project-2-harbor-view/
     └── 09-monitoring/
 ```
 
-Each evidence directory contains sanitized implementation screenshots and descriptive documentation.
+The repository contains the documented EC2 provisioning script and sanitized AWS implementation evidence.
 
 
 ## 18. Production Improvement Opportunities
