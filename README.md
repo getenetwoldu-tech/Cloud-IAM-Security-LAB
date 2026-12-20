@@ -1,58 +1,119 @@
 
 # AWS Cloud & IAM Security Lab
 
-Hands-on AWS projects focused on cloud engineering, Identity and Access Management (IAM), cloud security, infrastructure monitoring, and automation.
+**Cloud Support | Identity & Access Management | AWS Cloud Security | Python Automation**
 
 ## About This Repository
 
-This portfolio documents my practical AWS experience through the Per Scholas AWS re/Start program and independent cloud security labs.
+This portfolio demonstrates my hands-on AWS experience through the Per Scholas AWS re/Start program and independent cloud security projects.
 
-My goal is to build, secure, monitor, automate, and troubleshoot AWS environments while applying least-privilege security principles.
+My focus is on deploying, securing, monitoring, automating, and troubleshooting AWS environments while applying least-privilege security principles.
 
-## Existing AWS Labs
+## Completed Flagship Projects
 
-| Project | Technologies & Skills | Status |
+| Project | Technologies | Status |
 |---|---|---|
-| [AWS IAM](project-1-aws-iam/) | RBAC, ABAC, IAM policies, permission boundaries | In progress |
-| [S3 Storage Security](project-storage-s3-security/) | Bucket policies, encryption, public access protection | Partially implemented |
-| [KMS & Secrets Manager](project-encryption-kms-secrets/) | Encryption, secrets management, IAM guardrails | Sandbox restricted |
-| [VPC Network Hardening](project-vpc-network-hardening/) | EC2, VPC, security groups, network security | Partially implemented |
+| [01 — AWS IAM, Least Privilege & CloudTrail](./project-1-aws-iam/) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Completed |
+| [02 — Harbor View: AWS Cloud Infrastructure & High Availability](./project-2-harbor-view/) | VPC, EC2, RDS, ALB, Auto Scaling, SSM, CloudWatch | ✅ Completed |
+| [03 — AWS Security Resource Reporter](./project-3-aws-security-resource-reporter/) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
 
-## Flagship Project Roadmap
+## Implementation and Validation Results
 
-### Project 1: Least-Privilege IAM & CloudTrail
-- Custom IAM policies
-- Least-privilege access
-- S3 resource-level permissions
-- CloudTrail security auditing
-- Access validation and troubleshooting
+### Project 1 — AWS IAM, Least Privilege & CloudTrail
 
-### Project 2: Segmented VPC + EC2 + CloudWatch
-- Public and private subnets
-- Route tables and security groups
-- Linux and EC2 administration
-- CloudWatch monitoring and alarms
-- Network connectivity testing
+- Implemented custom IAM policies and resource-level permissions.
+- Applied least-privilege access controls to Amazon S3.
+- Passed 9 out of 9 simulated IAM authorization tests.
+- Investigated and documented 6 CloudTrail management events.
+- Documented policy troubleshooting and remediation.
+- Recorded 23 implementation evidence screenshots.
 
-### Project 3: Python Lambda + EventBridge Reporter
-- Python and Boto3
-- AWS Lambda
-- EventBridge Scheduler
-- Automated security reporting
-- CloudWatch Logs and error handling
+### Project 2 — Harbor View: AWS Cloud Infrastructure & High Availability
 
-## Technical Focus
+- Deployed AWS web infrastructure across two Availability Zones.
+- Configured Application Load Balancer and EC2 Auto Scaling.
+- Implemented private PostgreSQL RDS database placement.
+- Configured restricted security groups and AWS Systems Manager access.
+- Validated automatic EC2 instance replacement following a controlled Apache service failure.
+- Verified restoration of healthy load balancer targets.
+- Recorded 33 implementation evidence screenshots.
 
-- Cloud Engineering
-- Identity and Access Management
+### Project 3 — AWS Security Resource Reporter
+
+- Developed an AWS Lambda function using Python and Boto3.
+- Automated EC2, S3, and IAM resource inventory reporting.
+- Configured recurring execution using Amazon EventBridge Scheduler.
+- Implemented separate IAM execution roles with restricted permissions.
+- Published structured JSON reports to CloudWatch Logs.
+- Verified manual and scheduled Lambda executions.
+- Configured seven-day log retention and disabled the schedule after testing for cost control.
+- Recorded 22 implementation evidence screenshots.
+
+## Portfolio Highlights
+
+- 3 completed flagship AWS projects.
+- 78 documented implementation evidence screenshots.
+- 9 successful simulated IAM authorization tests.
+- 6 investigated CloudTrail management events.
+- Multi-AZ web infrastructure deployment.
+- Automated resource inventory and structured logging.
+- Security configuration, troubleshooting, and technical documentation.
+
+## Supporting AWS Labs
+
+| Lab | Technologies and Skills | Status |
+|---|---|---|
+| [S3 Storage Security](./project-storage-s3-security/) | Bucket policies, encryption, versioning, public access protection | Partially implemented |
+| [KMS & Secrets Manager](./project-encryption-kms-secrets/) | Encryption, secrets management, IAM guardrails | Sandbox restricted |
+| [VPC Network Hardening](./project-vpc-network-hardening/) | EC2, VPC, security groups, network security | Partially implemented |
+
+## Technical Skills Demonstrated
+
+| Category | Skills |
+|---|---|
+| Identity & Access Management | IAM users, roles, RBAC, least privilege, custom JSON policies, trust relationships |
+| Cloud Infrastructure | EC2, VPC, RDS, ALB, Auto Scaling |
+| Cloud Security | Security groups, S3 security, encryption, Secrets Manager |
+| Monitoring & Auditing | CloudWatch, CloudTrail, structured logging |
+| Automation | Python, Boto3, Lambda, EventBridge Scheduler, Bash |
+| Troubleshooting | Access-denied investigation, policy validation, service failure recovery, log analysis |
+| Documentation | Architecture diagrams, technical procedures, source code, implementation evidence |
+
+## Security and Operational Practices
+
+- Least-privilege IAM permissions.
+- Separation of service execution roles.
+- Restricted network access.
+- Secure credential management.
+- Logging and monitoring.
+- Resource lifecycle and cost awareness.
+- Documentation of testing results and implementation limitations.
+
+## Lab Scope and Future Improvements
+
+These projects were implemented in AWS learning and personal lab environments rather than production environments.
+
+Future improvements include:
+
+- Live IAM role authorization testing.
+- Infrastructure as Code using Terraform or CloudFormation.
+- Automated Python unit testing.
+- CloudWatch alarms and operational alerting.
+- Additional identity lifecycle and access management projects.
+
+## Career Focus
+
+- AWS Cloud Support
+- Identity & Access Management (IAM)
+- Access Provisioning
 - Cloud Security
-- Linux Administration
-- Network Security
-- Python and AWS Automation
-- Security Monitoring and Troubleshooting
+- Cloud Infrastructure Operations
 
-## Lab Standards
+## Author
 
-Each project will document its architecture, implementation steps, security controls, test results, limitations, and resource cleanup.
+**Getenet Woldu**
 
-All projects are conducted in authorized training environments using synthetic data and sanitized implementation evidence.
+Per Scholas AWS re/Start | Cloud Computing & Networks
+
+- [GitHub Profile](https://github.com/getenetwoldu-tech)
+- [LinkedIn](https://www.linkedin.com/in/getenetwoldu-cybersecurity)
