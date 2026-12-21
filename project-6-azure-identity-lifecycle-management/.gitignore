@@ -1,0 +1,8 @@
+# Keep live tenant exports and local secrets out of Git.
+local-reports/
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+.DS_Store
