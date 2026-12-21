@@ -1,13 +1,14 @@
+# Cloud & Enterprise IAM Security Portfolio
 
-# AWS Cloud & IAM Security Lab
-
-**Cloud Support | Identity & Access Management | AWS Cloud Security | Python Automation**
+**Cloud Support | Identity & Access Management | AWS | Microsoft Entra ID | Python & PowerShell Automation**
 
 ## About This Repository
 
-This portfolio demonstrates my hands-on AWS experience through the Per Scholas AWS re/Start program and independent cloud security projects.
+This portfolio demonstrates my hands-on experience with AWS cloud infrastructure, cloud security, and enterprise identity and access management through the Per Scholas AWS re/Start program and independent technical projects.
 
-My focus is on deploying, securing, monitoring, automating, and troubleshooting AWS environments while applying least-privilege security principles.
+My focus is on deploying, securing, monitoring, automating, and troubleshooting cloud environments while applying least-privilege security principles.
+
+The projects demonstrate practical experience with AWS IAM, Microsoft Entra ID, employee identity lifecycle management, security group administration, audit logging, Python automation, PowerShell, and Microsoft Graph.
 
 ## Completed Flagship Projects
 
@@ -16,6 +17,7 @@ My focus is on deploying, securing, monitoring, automating, and troubleshooting 
 | [01 — AWS IAM, Least Privilege & CloudTrail](./project-1-aws-iam/) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Completed |
 | [02 — Harbor View: AWS Cloud Infrastructure & High Availability](./project-2-harbor-view/) | VPC, EC2, RDS, ALB, Auto Scaling, SSM, CloudWatch | ✅ Completed |
 | [03 — AWS Security Resource Reporter](./project-3-aws-security-resource-reporter/) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
+| [06 — Enterprise Identity Lifecycle Management](./project-6-azure-identity-lifecycle-management/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Joiner–Mover–Leaver, Audit Logs | ✅ Core lab completed |
 
 ## Implementation and Validation Results
 
@@ -49,15 +51,32 @@ My focus is on deploying, securing, monitoring, automating, and troubleshooting 
 - Configured seven-day log retention and disabled the schedule after testing for cost control.
 - Recorded 22 implementation evidence screenshots.
 
+### Project 6 — Enterprise Identity Lifecycle Management
+
+- Provisioned 8 fictional employee identities in Microsoft Entra ID.
+- Configured 4 departmental security groups.
+- Implemented the Joiner–Mover–Leaver identity lifecycle.
+- Simulated an employee transfer from IT Support to Engineering.
+- Disabled a departing employee account, revoked sessions, and removed departmental group membership.
+- Reviewed Microsoft Entra ID audit logs to verify successful administrative operations.
+- Connected to Microsoft Graph using delegated read-only permissions.
+- Generated employee inventory and security group membership CSV reports using PowerShell.
+- Troubleshot and corrected an incomplete group membership report.
+- Validated 7 enabled accounts, 1 disabled account, and 7 direct group memberships.
+- Documented 21 sanitized implementation screenshots.
+
 ## Portfolio Highlights
 
-- 3 completed flagship AWS projects.
-- 78 documented implementation evidence screenshots.
+- 4 flagship cloud and IAM projects with completed core implementations.
+- 3 supporting AWS security labs.
+- 99 documented implementation evidence screenshots across flagship projects.
 - 9 successful simulated IAM authorization tests.
 - 6 investigated CloudTrail management events.
-- Multi-AZ web infrastructure deployment.
-- Automated resource inventory and structured logging.
-- Security configuration, troubleshooting, and technical documentation.
+- 8 employee identities and 4 departmental security groups.
+- Joiner–Mover–Leaver identity lifecycle management.
+- Multi-AZ AWS web infrastructure deployment.
+- Automated cloud resource inventory and identity reporting.
+- Security configuration, troubleshooting, auditing, and technical documentation.
 
 ## Supporting AWS Labs
 
@@ -71,13 +90,14 @@ My focus is on deploying, securing, monitoring, automating, and troubleshooting 
 
 | Category | Skills |
 |---|---|
-| Identity & Access Management | IAM users, roles, RBAC, least privilege, custom JSON policies, trust relationships |
-| Cloud Infrastructure | EC2, VPC, RDS, ALB, Auto Scaling |
+| Identity & Access Management | AWS IAM, Microsoft Entra ID, RBAC, least privilege, custom IAM policies, trust relationships |
+| Identity Lifecycle Management | User provisioning, department transfers, deprovisioning, security groups, session revocation |
+| Cloud Infrastructure | EC2, VPC, RDS, Application Load Balancer, Auto Scaling |
 | Cloud Security | Security groups, S3 security, encryption, Secrets Manager |
-| Monitoring & Auditing | CloudWatch, CloudTrail, structured logging |
-| Automation | Python, Boto3, Lambda, EventBridge Scheduler, Bash |
-| Troubleshooting | Access-denied investigation, policy validation, service failure recovery, log analysis |
-| Documentation | Architecture diagrams, technical procedures, source code, implementation evidence |
+| Monitoring & Auditing | CloudWatch, CloudTrail, Microsoft Entra ID audit logs, structured logging |
+| Automation | Python, Boto3, Lambda, EventBridge Scheduler, Bash, PowerShell, Microsoft Graph |
+| Troubleshooting | Access-denied investigation, policy validation, service recovery, group membership reconciliation |
+| Documentation | Architecture diagrams, technical procedures, source code, CSV reporting, implementation evidence |
 
 ## Security and Operational Practices
 
@@ -91,7 +111,7 @@ My focus is on deploying, securing, monitoring, automating, and troubleshooting 
 
 ## Lab Scope and Future Improvements
 
-These projects were implemented in AWS learning and personal lab environments rather than production environments.
+These projects were implemented in AWS learning environments and a personal Microsoft Entra ID lab tenant rather than production environments.
 
 Future improvements include:
 
@@ -99,7 +119,11 @@ Future improvements include:
 - Infrastructure as Code using Terraform or CloudFormation.
 - Automated Python unit testing.
 - CloudWatch alarms and operational alerting.
-- Additional identity lifecycle and access management projects.
+- End-to-end validation of the consolidated PowerShell inventory script.
+- Automated identity provisioning and deprovisioning.
+- Single Sign-On (SSO) and Conditional Access.
+- Privileged Identity Management (PIM).
+- Identity governance and access review workflows.
 
 ## Career Focus
 
