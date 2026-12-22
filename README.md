@@ -8,136 +8,233 @@ This portfolio demonstrates my hands-on experience with AWS cloud infrastructure
 
 My focus is on deploying, securing, monitoring, automating, and troubleshooting cloud environments while applying least-privilege security principles.
 
-The projects demonstrate practical experience with AWS IAM, Microsoft Entra ID, employee identity lifecycle management, security group administration, audit logging, Python automation, PowerShell, and Microsoft Graph.
+These projects demonstrate practical experience with AWS IAM, Microsoft Entra ID, identity lifecycle management, enterprise single sign-on (SSO), SAML 2.0, multi-factor authentication (MFA), access management, audit logging, Python, PowerShell, and Microsoft Graph.
 
 ## Completed Flagship Projects
 
 | Project | Technologies | Status |
 |---|---|---|
-| [01 — AWS IAM, Least Privilege & CloudTrail](./project-1-aws-iam/) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Completed |
-| [02 — Harbor View: AWS Cloud Infrastructure & High Availability](./project-2-harbor-view/) | VPC, EC2, RDS, ALB, Auto Scaling, SSM, CloudWatch | ✅ Completed |
-| [03 — AWS Security Resource Reporter](./project-3-aws-security-resource-reporter/) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
-| [06 — Enterprise Identity Lifecycle Management](./project-6-azure-identity-lifecycle-management/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Joiner–Mover–Leaver, Audit Logs | ✅ Core lab completed |
+| [01 – AWS IAM, Least Privilege & CloudTrail](./project-1-aws-iam/) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Completed |
+| [02 – Harbor View: AWS Cloud Infrastructure & High Availability](./project-2-harbor-view/) | VPC, EC2, RDS, ALB, Auto Scaling, SSM, CloudWatch | ✅ Completed |
+| [03 – AWS Security Resource Reporter](./project-3-aws-security-resource-reporter/) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
+| [06 – Enterprise Identity Lifecycle Management](./project-6-azure-identity-lifecycle-management/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Joiner–Mover–Leaver, Audit Logs | ✅ Core lab completed |
+| [07 – Microsoft Entra Enterprise SSO & Authentication Management](./project-7-azure-enterprise-sso/) | Microsoft Entra ID, SAML 2.0, SSO, MFA, Application Assignments, Authentication Troubleshooting | ✅ Core lab completed |
 
 ## Implementation and Validation Results
 
-### Project 1 — AWS IAM, Least Privilege & CloudTrail
-
-- Implemented custom IAM policies and resource-level permissions.
-- Applied least-privilege access controls to Amazon S3.
-- Passed 9 out of 9 simulated IAM authorization tests.
-- Investigated and documented 6 CloudTrail management events.
-- Documented policy troubleshooting and remediation.
-- Recorded 23 implementation evidence screenshots.
-
-### Project 2 — Harbor View: AWS Cloud Infrastructure & High Availability
-
-- Deployed AWS web infrastructure across two Availability Zones.
-- Configured Application Load Balancer and EC2 Auto Scaling.
-- Implemented private PostgreSQL RDS database placement.
-- Configured restricted security groups and AWS Systems Manager access.
-- Validated automatic EC2 instance replacement following a controlled Apache service failure.
-- Verified restoration of healthy load balancer targets.
-- Recorded 33 implementation evidence screenshots.
-
-### Project 3 — AWS Security Resource Reporter
-
-- Developed an AWS Lambda function using Python and Boto3.
-- Automated EC2, S3, and IAM resource inventory reporting.
-- Configured recurring execution using Amazon EventBridge Scheduler.
-- Implemented separate IAM execution roles with restricted permissions.
-- Published structured JSON reports to CloudWatch Logs.
-- Verified manual and scheduled Lambda executions.
-- Configured seven-day log retention and disabled the schedule after testing for cost control.
-- Recorded 22 implementation evidence screenshots.
-
-### Project 6 — Enterprise Identity Lifecycle Management
-
-- Provisioned 8 fictional employee identities in Microsoft Entra ID.
-- Configured 4 departmental security groups.
-- Implemented the Joiner–Mover–Leaver identity lifecycle.
-- Simulated an employee transfer from IT Support to Engineering.
-- Disabled a departing employee account, revoked sessions, and removed departmental group membership.
-- Reviewed Microsoft Entra ID audit logs to verify successful administrative operations.
-- Connected to Microsoft Graph using delegated read-only permissions.
-- Generated employee inventory and security group membership CSV reports using PowerShell.
-- Troubleshot and corrected an incomplete group membership report.
-- Validated 7 enabled accounts, 1 disabled account, and 7 direct group memberships.
-- Documented 21 sanitized implementation screenshots.
-
-## Portfolio Highlights
-
-- 4 flagship cloud and IAM projects with completed core implementations.
-- 3 supporting AWS security labs.
-- 99 documented implementation evidence screenshots across flagship projects.
-- 9 successful simulated IAM authorization tests.
-- 6 investigated CloudTrail management events.
-- 8 employee identities and 4 departmental security groups.
-- Joiner–Mover–Leaver identity lifecycle management.
-- Multi-AZ AWS web infrastructure deployment.
-- Automated cloud resource inventory and identity reporting.
-- Security configuration, troubleshooting, auditing, and technical documentation.
-
-## Supporting AWS Labs
-
-| Lab | Technologies and Skills | Status |
-|---|---|---|
-| [S3 Storage Security](./project-storage-s3-security/) | Bucket policies, encryption, versioning, public access protection | Partially implemented |
-| [KMS & Secrets Manager](./project-encryption-kms-secrets/) | Encryption, secrets management, IAM guardrails | Sandbox restricted |
-| [VPC Network Hardening](./project-vpc-network-hardening/) | EC2, VPC, security groups, network security | Partially implemented |
-
-## Technical Skills Demonstrated
-
-| Category | Skills |
+| Technical Area | Implementation and Validation |
 |---|---|
-| Identity & Access Management | AWS IAM, Microsoft Entra ID, RBAC, least privilege, custom IAM policies, trust relationships |
-| Identity Lifecycle Management | User provisioning, department transfers, deprovisioning, security groups, session revocation |
-| Cloud Infrastructure | EC2, VPC, RDS, Application Load Balancer, Auto Scaling |
-| Cloud Security | Security groups, S3 security, encryption, Secrets Manager |
-| Monitoring & Auditing | CloudWatch, CloudTrail, Microsoft Entra ID audit logs, structured logging |
-| Automation | Python, Boto3, Lambda, EventBridge Scheduler, Bash, PowerShell, Microsoft Graph |
-| Troubleshooting | Access-denied investigation, policy validation, service recovery, group membership reconciliation |
-| Documentation | Architecture diagrams, technical procedures, source code, CSV reporting, implementation evidence |
+| Identity and Access Management | Least-privilege IAM policies and restricted resource access |
+| Access Control | Positive and negative authorization testing |
+| Cloud Infrastructure | Network segmentation and highly available AWS infrastructure |
+| High Availability | Application failure simulation and automated instance recovery |
+| Automation | Python-based AWS resource reporting and PowerShell identity reporting |
+| Identity Lifecycle | Employee onboarding, department transfers, and offboarding |
+| Enterprise Federation | SAML 2.0 enterprise application integration |
+| Authentication | Microsoft Authenticator registration and sign-in troubleshooting |
+| Application Authorization | Assigned-user access and unassigned-user denial |
+| Monitoring and Auditing | AWS CloudTrail, CloudWatch, and Microsoft Entra logs |
 
-## Security and Operational Practices
+---
 
-- Least-privilege IAM permissions.
-- Separation of service execution roles.
-- Restricted network access.
-- Secure credential management.
-- Logging and monitoring.
-- Resource lifecycle and cost awareness.
-- Documentation of testing results and implementation limitations.
+## Project 01 – AWS IAM, Least Privilege & CloudTrail
 
-## Lab Scope and Future Improvements
+[View Project Documentation](./project-1-aws-iam/)
 
-These projects were implemented in AWS learning environments and a personal Microsoft Entra ID lab tenant rather than production environments.
+### Objective
 
-Future improvements include:
+Implement secure AWS identity and access management controls using least-privilege permissions and validate access through security testing and audit logging.
 
-- Live IAM role authorization testing.
-- Infrastructure as Code using Terraform or CloudFormation.
-- Automated Python unit testing.
-- CloudWatch alarms and operational alerting.
-- End-to-end validation of the consolidated PowerShell inventory script.
-- Automated identity provisioning and deprovisioning.
-- Single Sign-On (SSO) and Conditional Access.
-- Privileged Identity Management (PIM).
-- Identity governance and access review workflows.
+### Implementation
 
-## Career Focus
+- Configured AWS IAM identities and policies.
+- Implemented role-based access control concepts.
+- Created JSON-based permission policies.
+- Applied least-privilege access to AWS resources.
+- Tested allowed and denied actions.
+- Reviewed CloudTrail events for security auditing.
+- Used IAM policy evaluation to troubleshoot access issues.
 
-- AWS Cloud Support
-- Identity & Access Management (IAM)
-- Access Provisioning
-- Cloud Security
-- Cloud Infrastructure Operations
+### Skills Demonstrated
 
-## Author
+- AWS IAM administration
+- Access management
+- Least-privilege permissions
+- JSON policy development
+- Authentication and authorization
+- Security auditing
+- Access-denied troubleshooting
 
-**Getenet Woldu**
+---
 
-Per Scholas AWS re/Start | Cloud Computing & Networks
+## Project 02 – Harbor View: AWS Cloud Infrastructure & High Availability
 
-- [GitHub Profile](https://github.com/getenetwoldu-tech)
-- [LinkedIn](https://www.linkedin.com/in/getenetwoldu-cybersecurity)
+[View Project Documentation](./project-2-harbor-view/)
+
+### Objective
+
+Design and deploy a highly available AWS environment for a fictional enterprise while applying network security, monitoring, and operational support practices.
+
+### Implementation
+
+- Configured Amazon VPC networking.
+- Implemented public and private network segmentation.
+- Deployed Amazon EC2 instances.
+- Configured Application Load Balancing.
+- Implemented EC2 Auto Scaling.
+- Configured Amazon RDS connectivity.
+- Used AWS Systems Manager for instance management.
+- Configured CloudWatch monitoring.
+- Tested application failure and recovery.
+
+### Validation
+
+- Reviewed load balancer target health.
+- Simulated an application service failure.
+- Validated automated instance replacement.
+- Confirmed healthy application targets after recovery.
+- Tested private database connectivity.
+
+### Skills Demonstrated
+
+- Cloud infrastructure deployment
+- AWS networking
+- Linux administration
+- Network troubleshooting
+- Application availability
+- Infrastructure monitoring
+- Incident troubleshooting
+- Fault tolerance and automated recovery
+
+---
+
+## Project 03 – AWS Security Resource Reporter
+
+[View Project Documentation](./project-3-aws-security-resource-reporter/)
+
+### Objective
+
+Develop an automated AWS resource reporting solution to improve operational visibility and reduce manual resource inventory tasks.
+
+### Implementation
+
+- Developed a Python-based resource reporter.
+- Used the Boto3 AWS SDK.
+- Deployed the solution using AWS Lambda.
+- Configured EventBridge Scheduler.
+- Implemented least-privilege execution permissions.
+- Reviewed execution results in CloudWatch Logs.
+
+### Reporting Capabilities
+
+- EC2 instance inventory and instance states.
+- Amazon S3 bucket inventory.
+- AWS IAM account summary information.
+- Scheduled resource reporting.
+- Execution logging and troubleshooting.
+
+### Skills Demonstrated
+
+- Python automation
+- Boto3
+- AWS Lambda
+- Event-driven architecture
+- IAM execution roles
+- CloudWatch Logs
+- Cloud operations automation
+- API-based resource inventory
+
+---
+
+## Project 06 – Enterprise Identity Lifecycle Management
+
+[View Project Documentation](./project-6-azure-identity-lifecycle-management/)
+
+### Objective
+
+Implement an enterprise identity lifecycle management environment using Microsoft Entra ID and demonstrate employee access administration throughout the Joiner–Mover–Leaver lifecycle.
+
+### Implementation
+
+- Created eight fictional employee identities.
+- Configured four departmental security groups.
+- Managed employee account provisioning.
+- Implemented department-based access assignments.
+- Validated employee department transfers.
+- Disabled an offboarded employee account.
+- Initiated session revocation for the offboarded employee.
+- Removed unnecessary security group memberships.
+- Reviewed Microsoft Entra audit logs.
+- Developed PowerShell-based identity inventory reporting using Microsoft Graph.
+
+### Validation Results
+
+| Control | Result |
+|---|---|
+| Employee identities | 8 |
+| Departmental security groups | 4 |
+| Enabled employee accounts | 7 |
+| Disabled employee accounts | 1 |
+| Final security group memberships | 7 |
+| Joiner workflow | Validated |
+| Mover workflow | Validated |
+| Leaver workflow | Validated |
+| Audit logging | Reviewed |
+| Identity reporting | Developed and demonstrated |
+
+### Skills Demonstrated
+
+- Microsoft Entra ID administration
+- Enterprise identity lifecycle management
+- Joiner–Mover–Leaver workflows
+- User provisioning and deprovisioning
+- Security group administration
+- Account access management
+- Session revocation
+- Microsoft Graph
+- PowerShell automation
+- Identity auditing and troubleshooting
+
+---
+
+## Project 07 – Microsoft Entra Enterprise SSO & Authentication Management
+
+[View Project Documentation](./project-7-azure-enterprise-sso/)
+
+### Business Scenario
+
+Harbor View Technologies requires centralized employee authentication and restricted access to an enterprise application.
+
+The objective is to allow designated employees to authenticate through Microsoft Entra ID while preventing unassigned employees from accessing the application.
+
+### Implementation
+
+- Created the Harbor View Enterprise SSO application.
+- Configured Microsoft Entra ID as the identity provider.
+- Integrated the Microsoft Entra SAML Toolkit as the service provider.
+- Configured SAML 2.0 single sign-on.
+- Configured Entity ID and Assertion Consumer Service URL.
+- Configured SAML sign-on URL.
+- Configured SAML attributes and NameID claims.
+- Configured the SAML signing certificate.
+- Enabled mandatory application assignment.
+- Assigned authorized employees.
+- Registered Microsoft Authenticator for test users.
+- Troubleshot interrupted authentication attempts.
+- Validated authorized and unauthorized application access.
+- Investigated Microsoft Entra sign-in and audit logs.
+
+### Identity Federation Architecture
+
+```mermaid
+flowchart TD
+    A[Employee Browser] --> B[Enterprise Application]
+    B -->|SAML Authentication Request| C[Microsoft Entra ID]
+    C --> D[User Authentication]
+    D --> E[Application Assignment Check]
+    E -->|Authorized| F[Signed SAML Assertion]
+    F --> G[Application Access Granted]
+    E -->|Not Assigned| H[Application Access Denied]
+    C --> I[Sign-in Logs]
+    J[IAM Administrator] --> C
+    C --> K[Audit Logs]
