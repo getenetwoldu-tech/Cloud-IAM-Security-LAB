@@ -24,12 +24,13 @@ These projects demonstrate practical experience with AWS IAM, Microsoft Entra ID
 
 | Technical Area | Implementation and Validation |
 |---|---|
-| Identity and Access Management | Least-privilege IAM policies and restricted resource access |
-| Access Control | Positive and negative authorization testing |
+| AWS IAM | Least-privilege IAM policies and restricted resource access |
+| Authorization Testing | 9 out of 9 simulated IAM authorization tests passed |
+| AWS Auditing | 6 CloudTrail management events investigated |
 | Cloud Infrastructure | Network segmentation and highly available AWS infrastructure |
 | High Availability | Application failure simulation and automated instance recovery |
 | Automation | Python-based AWS resource reporting and PowerShell identity reporting |
-| Identity Lifecycle | Employee onboarding, department transfers, and offboarding |
+| Identity Lifecycle | 8 employee identities and 4 departmental security groups |
 | Enterprise Federation | SAML 2.0 enterprise application integration |
 | Authentication | Microsoft Authenticator registration and sign-in troubleshooting |
 | Application Authorization | Assigned-user access and unassigned-user denial |
@@ -55,6 +56,12 @@ Implement secure AWS identity and access management controls using least-privile
 - Reviewed CloudTrail events for security auditing.
 - Used IAM policy evaluation to troubleshoot access issues.
 
+### Validation Results
+
+- Passed 9 out of 9 simulated IAM authorization tests.
+- Investigated 6 CloudTrail management events.
+- Validated restricted resource access.
+
 ### Skills Demonstrated
 
 - AWS IAM administration
@@ -79,19 +86,19 @@ Design and deploy a highly available AWS environment for a fictional enterprise 
 
 - Configured Amazon VPC networking.
 - Implemented public and private network segmentation.
-- Deployed Amazon EC2 instances.
+- Deployed Amazon EC2 instances across two Availability Zones.
 - Configured Application Load Balancing.
 - Implemented EC2 Auto Scaling.
-- Configured Amazon RDS connectivity.
+- Configured Amazon RDS database connectivity.
 - Used AWS Systems Manager for instance management.
 - Configured CloudWatch monitoring.
 - Tested application failure and recovery.
 
-### Validation
+### Validation Results
 
 - Reviewed load balancer target health.
-- Simulated an application service failure.
-- Validated automated instance replacement.
+- Simulated an Apache application service failure.
+- Validated automated EC2 instance replacement.
 - Confirmed healthy application targets after recovery.
 - Tested private database connectivity.
 
@@ -131,6 +138,7 @@ Develop an automated AWS resource reporting solution to improve operational visi
 - Amazon S3 bucket inventory.
 - AWS IAM account summary information.
 - Scheduled resource reporting.
+- Structured JSON output.
 - Execution logging and troubleshooting.
 
 ### Skills Demonstrated
@@ -182,6 +190,8 @@ Implement an enterprise identity lifecycle management environment using Microsof
 | Audit logging | Reviewed |
 | Identity reporting | Developed and demonstrated |
 
+The consolidated PowerShell inventory script requires additional end-to-end live tenant validation.
+
 ### Skills Demonstrated
 
 - Microsoft Entra ID administration
@@ -226,7 +236,7 @@ The objective is to allow designated employees to authenticate through Microsoft
 
 ### Identity Federation Architecture
 
-```mermaid
+~~~mermaid
 flowchart TD
     A[Employee Browser] --> B[Enterprise Application]
     B -->|SAML Authentication Request| C[Microsoft Entra ID]
@@ -238,3 +248,273 @@ flowchart TD
     C --> I[Sign-in Logs]
     J[IAM Administrator] --> C
     C --> K[Audit Logs]
+~~~
+
+[View Detailed SAML Architecture](./project-7-azure-enterprise-sso/architecture/saml-flow.md)
+
+### Access Control Validation
+
+| Employee | Application Assignment | Observed Result |
+|---|---|---|
+| Alex Carter | Assigned | ✅ Successful SSO |
+| Daniel Miller | Assigned | ✅ Assignment verified |
+| Jordan Smith | Not assigned | ✅ Access denied |
+
+Daniel Miller's application assignment was verified through audit logs. His end-to-end SSO was not tested.
+
+### Authentication Troubleshooting
+
+During testing, an authorized employee experienced interrupted authentication attempts.
+
+The investigation included:
+
+1. Reviewing Microsoft Entra sign-in logs.
+2. Reviewing authentication details.
+3. Identifying a password expiration issue.
+4. Completing the required account authentication setup.
+5. Retesting enterprise single sign-on.
+6. Confirming successful access and corresponding sign-in records.
+
+### Unauthorized Access Testing
+
+An unassigned employee attempted to access the enterprise application.
+
+Microsoft Entra ID returned error `AADSTS50105`, confirming that the user was not assigned access to the application.
+
+This test demonstrates the distinction between authentication and authorization: a user may have a valid identity but still lack permission to access a protected application.
+
+### MFA Validation
+
+Microsoft Authenticator registration was verified for Alex Carter and Jordan Smith.
+
+The final application sign-in records showed a previously satisfied first-factor authentication requirement rather than evidence of a fresh MFA challenge.
+
+MFA registration and application access validation are documented separately.
+
+### Audit and Monitoring
+
+Reviewed Microsoft Entra audit events related to:
+
+- Enterprise application creation.
+- Service principal configuration.
+- SAML configuration updates.
+- Application credential configuration.
+- Application role assignments.
+- Administrative changes.
+- Assignment initiators and targets.
+- Modified properties.
+
+### Project Evidence
+
+The project contains 28 sanitized screenshots documenting configuration, authentication troubleshooting, access validation, and auditing.
+
+| Resource | Documentation |
+|---|---|
+| Architecture | [SAML Authentication Flow](./project-7-azure-enterprise-sso/architecture/saml-flow.md) |
+| Implementation | [Implementation Guide](./project-7-azure-enterprise-sso/docs/implementation-guide.md) |
+| Troubleshooting | [Authentication Troubleshooting](./project-7-azure-enterprise-sso/docs/troubleshooting.md) |
+| Access Testing | [Access Validation](./project-7-azure-enterprise-sso/docs/access-validation.md) |
+| Evidence | [Screenshot Evidence](./project-7-azure-enterprise-sso/screenshots/) |
+| Evidence Index | [Evidence Index](./project-7-azure-enterprise-sso/docs/evidence-index.md) |
+| Access Report | [Employee Access Matrix](./project-7-azure-enterprise-sso/reports/access-matrix.csv) |
+| Sign-in Report | [Sign-in Validation](./project-7-azure-enterprise-sso/reports/sign-in-validation.csv) |
+
+### Skills Demonstrated
+
+- Enterprise single sign-on
+- SAML 2.0 identity federation
+- Identity provider and service provider integration
+- SAML claims and certificate configuration
+- Enterprise application administration
+- Application access assignments
+- MFA registration
+- Authentication and authorization
+- Sign-in troubleshooting
+- Least-privilege application access
+- Identity security auditing
+
+---
+
+## Supporting AWS Security Labs
+
+| Project | Technologies and Focus | Status |
+|---|---|---|
+| [AWS VPC & Network Security Hardening](./project-vpc-network-hardening/) | VPC, EC2, Security Groups, Network Security | Partially implemented |
+| [Amazon S3 Storage Security](./project-storage-s3-security/) | S3, IAM, Encryption, Bucket Policies | Partially implemented |
+| [AWS Encryption, KMS & Secrets Management](./project-encryption-kms-secrets/) | KMS, Secrets Manager, IAM | Sandbox restricted |
+
+These supporting labs reinforce cloud infrastructure security, secure resource configuration, access management, and defense-in-depth concepts.
+
+Individual project documentation includes implementation results, troubleshooting, and applicable lab limitations.
+
+---
+
+## Portfolio at a Glance
+
+| Metric | Result |
+|---|---|
+| Flagship projects | 5 |
+| Supporting AWS security labs | 3 |
+| Total published project folders | 8 |
+| Simulated IAM authorization tests | 9/9 passed |
+| CloudTrail management events investigated | 6 |
+| Fictional Entra ID employee identities | 8 |
+| Departmental security groups | 4 |
+| Project 7 evidence screenshots | 28 |
+| Primary cloud platforms | AWS and Microsoft Entra ID |
+
+---
+
+## Technical Skills
+
+### Identity & Access Management
+
+- Microsoft Entra ID (Azure Active Directory)
+- AWS IAM
+- Enterprise Single Sign-On (SSO)
+- SAML 2.0
+- Multi-Factor Authentication (MFA)
+- Identity Federation
+- Identity Lifecycle Management
+- Joiner–Mover–Leaver
+- User Provisioning and Deprovisioning
+- Role-Based Access Control (RBAC)
+- Least-Privilege Access
+- Application Assignments
+- Security Group Administration
+- Authentication and Authorization
+- Sign-in and Audit Log Analysis
+
+### AWS Cloud Computing
+
+- Amazon EC2
+- Amazon S3
+- Amazon VPC
+- Amazon RDS
+- Application Load Balancer
+- EC2 Auto Scaling
+- AWS Lambda
+- Amazon EventBridge
+- AWS Systems Manager
+- Amazon CloudWatch
+- AWS CloudTrail
+- AWS Key Management Service
+- AWS Secrets Manager
+
+### Automation and Programming
+
+- Python
+- Boto3
+- PowerShell
+- Microsoft Graph
+- Bash
+- Java
+- JSON
+- REST APIs
+- Git and GitHub
+
+### Cloud Support and Troubleshooting
+
+- Linux and Windows fundamentals
+- TCP/IP networking
+- Network connectivity troubleshooting
+- Cloud resource monitoring
+- Application availability
+- Access-denied troubleshooting
+- Authentication failure investigation
+- Log analysis
+- Root cause analysis
+- Technical documentation
+- Incident escalation
+
+---
+
+## Security Principles Applied
+
+- Least privilege
+- Defense in depth
+- Separation of authentication and authorization
+- Role-based access control
+- Secure identity lifecycle management
+- Centralized authentication
+- Restricted enterprise application access
+- Network segmentation
+- Encryption and secure storage
+- Monitoring and audit logging
+- Automated operational reporting
+- Positive and negative security testing
+
+## Project Documentation Standards
+
+Projects are documented using applicable combinations of:
+
+- Business objectives and technical requirements
+- Architecture diagrams
+- Implementation guides
+- Configuration screenshots
+- Security policies
+- Automation scripts
+- Testing and validation results
+- Troubleshooting procedures
+- Root cause analysis
+- Audit evidence
+- Known limitations and lessons learned
+
+---
+
+## Career Focus
+
+I am developing practical experience aligned with the following roles:
+
+- IAM Analyst
+- Cloud Support Engineer
+- Cloud Support Associate
+- Identity and Access Management Specialist
+- Access Management Analyst
+- IAM Support Analyst
+
+My goal is to help organizations maintain secure, reliable cloud environments while improving identity management, access security, operational efficiency, and troubleshooting.
+
+## Professional Development
+
+- B.S. Cloud Computing and Networks – Western Governors University (In Progress)
+- AWS re/Start Cloud Computing Program – Per Scholas (Expected January 2027)
+- Information Security Analyst Training – Correlation One
+- Software Development Engineering Training – Amazon Technical Academy
+
+## Future Portfolio Enhancements
+
+- Conditional Access policy implementation and validation
+- Privileged Identity Management (PIM)
+- Identity governance and access reviews
+- Automated employee provisioning
+- Additional Microsoft Graph automation
+- Advanced authentication and MFA troubleshooting
+- SCIM provisioning and application integrations
+
+---
+
+## Security and Lab Disclaimer
+
+All projects in this repository are educational, hands-on laboratory implementations and independent technical exercises.
+
+Fictional employee identities and business environments are used for demonstration purposes.
+
+These projects are not represented as production enterprise deployments. Results, testing limitations, and implementation scope are documented where applicable.
+
+Sensitive credentials, passwords, private keys, and authentication secrets should never be committed to this repository.
+
+[Security Policy](./SECURITY.md)
+
+---
+
+## Author
+
+**Getenet Woldu**
+
+Cloud Computing | Identity & Access Management | Cloud Support | AWS | Microsoft Entra ID
+
+- [GitHub Profile](https://github.com/getenetwoldu-tech)
+- [LinkedIn](https://www.linkedin.com/in/getenetwoldu-cybersecurity/)
+
+Building practical cloud and enterprise IAM solutions through hands-on implementation, automation, security validation, and continuous learning.
