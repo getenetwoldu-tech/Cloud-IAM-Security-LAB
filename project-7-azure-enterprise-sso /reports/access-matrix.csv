@@ -1,4 +1,0 @@
-user,assignment,expected_access,actual_sso,verification
-Alex Carter,Direct,Allow,Allowed,Application home and sign-in log
-Daniel Miller,Direct,Allow if authentication and SP prerequisites are met,Not tested,Assignment audit target and modified properties
-Jordan Smith,None,Deny,Denied,Error 50105 and sign-in log

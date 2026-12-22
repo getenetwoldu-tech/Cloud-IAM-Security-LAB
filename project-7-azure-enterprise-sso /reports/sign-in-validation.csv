@@ -1,5 +1,0 @@
-timestamp_utc,user,application,status,error_code,observed_reason
-2026-12-22T15:53:06Z,Alex Carter,Harbor View - Enterprise SSO,Interrupted,,Password expired per log additional details
-2026-12-22T15:58:50Z,Alex Carter,Harbor View - Enterprise SSO,Interrupted,,Root cause not confirmed
-2026-12-22T16:07:51Z,Alex Carter,Harbor View - Enterprise SSO,Success,,Previously satisfied first factor
-2026-12-22T16:37:26Z,Jordan Smith,Harbor View - Enterprise SSO,Failure,50105,Missing application assignment
