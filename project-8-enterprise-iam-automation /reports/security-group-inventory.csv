@@ -1,0 +1,5 @@
+DisplayName,SecurityEnabled,MailEnabled
+SG-Engineering,True,False
+SG-Finance,True,False
+SG-HR,True,False
+SG-IT-Support,True,False

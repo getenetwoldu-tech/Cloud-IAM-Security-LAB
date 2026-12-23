@@ -1,0 +1,10 @@
+DisplayName,Department,AccountEnabled,UserType
+Alex Carter,Engineering,True,Member
+Daniel Miller,Engineering,True,Member
+Emily Davis,Human Resources,True,Member
+Lab Administrator,,True,Member
+James Taylor,Engineering,True,Member
+Jessica Wilson,Human Resources,True,Member
+Jordan Smith,IT Support,True,Member
+Michael Brown,Finance,False,Member
+Sarah Johnson,Finance,True,Member

@@ -1,0 +1,3 @@
+DisplayName,AccountEnabled,ExpectedGroup,ActualGroup,GroupCompliant,ExpectedApp,ActualApp,AppCompliant,AuditStatus
+Jordan Smith,True,SG-IT-Support,SG-IT-Support,True,False,True,False,REVIEW
+Michael Brown,False,,SG-Finance,False,False,False,True,REVIEW

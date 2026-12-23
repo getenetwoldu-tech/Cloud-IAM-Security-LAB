@@ -1,0 +1,10 @@
+DisplayName,AccountEnabled,ExpectedGroup,ActualGroup,GroupCompliant,ExpectedApp,ActualApp,AppCompliant,AuditStatus
+Alex Carter,True,SG-Engineering,SG-Engineering,True,True,True,True,PASS
+Daniel Miller,True,SG-Engineering,SG-Engineering,True,True,True,True,PASS
+Emily Davis,True,SG-HR,SG-HR,True,False,False,True,PASS
+Lab Administrator,True,,,True,False,False,True,PASS
+James Taylor,True,SG-Engineering,SG-Engineering,True,False,False,True,PASS
+Jessica Wilson,True,SG-HR,SG-HR,True,False,False,True,PASS
+Jordan Smith,True,SG-IT-Support,SG-IT-Support,True,False,False,True,PASS
+Michael Brown,False,,,True,False,False,True,PASS
+Sarah Johnson,True,SG-Finance,SG-Finance,True,False,False,True,PASS
