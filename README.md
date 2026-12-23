@@ -19,6 +19,7 @@ These projects demonstrate practical experience with AWS IAM, Microsoft Entra ID
 | [03 – AWS Security Resource Reporter](./project-3-aws-security-resource-reporter/) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
 | [06 – Enterprise Identity Lifecycle Management](./project-6-azure-identity-lifecycle-management/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Joiner–Mover–Leaver, Audit Logs | ✅ Core lab completed |
 | [07 – Microsoft Entra Enterprise SSO & Authentication Management](./project-7-azure-enterprise-sso/) | Microsoft Entra ID, SAML 2.0, SSO, MFA, Application Assignments, Authentication Troubleshooting | ✅ Core lab completed |
+| [08 – Enterprise IAM Automation & Access Auditing](./project-8-enterprise-iam-automation/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Access Auditing, Identity Governance, CSV Reporting, Automated Testing | ✅ Completed |
 
 ## Implementation and Validation Results
 
@@ -334,6 +335,77 @@ The project contains 28 sanitized screenshots documenting configuration, authent
 - Identity security auditing
 
 ---
+
+
+## Project 08 – Enterprise IAM Automation & Access Auditing
+
+[View Project Documentation](./project-8-enterprise-iam-automation/)
+
+### Objective
+
+Develop a read-only IAM auditing solution to evaluate
+identity access against a defined organizational access policy.
+
+### Implementation
+
+- Connected to Microsoft Graph using delegated read-only permissions.
+- Retrieved user inventory, security groups and direct group memberships.
+- Reviewed enterprise application assignments.
+- Compared expected and actual access privileges.
+- Developed reusable PowerShell audit logic.
+- Detected unauthorized application assignments and residual group memberships.
+- Investigated false-positive findings and corrected whitespace comparison logic.
+- Generated seven CSV audit reports in the original lab.
+- Validated audit logic through offline automated testing.
+
+### Validation Results
+
+| Metric | Result |
+|---|---|
+| User accounts audited | 9 |
+| Enabled accounts | 8 |
+| Disabled accounts | 1 |
+| Security groups inventoried | 4 |
+| Direct group memberships reviewed | 7 |
+| Enterprise application assignments reviewed | 2 |
+| Corrected baseline discrepancies | 0 |
+| Simulated access violations detected | 2 of 2 |
+| Original CSV reports generated | 7 |
+| Published offline tests passed | 6 of 6 |
+| Offline tests failed | 0 |
+| Live directory changes during testing | None |
+
+### Skills Demonstrated
+
+- Enterprise identity and access management
+- Microsoft Graph API integration
+- PowerShell scripting and automation
+- Identity governance fundamentals
+- Access auditing and discrepancy detection
+- Least-privilege security
+- Root cause analysis
+- Security reporting and technical documentation
+- Git version control and automated testing
+
+### Project Evidence
+
+- [Architecture](./project-8-enterprise-iam-automation/architecture/iam-audit-architecture.md)
+- [Implementation Guide](./project-8-enterprise-iam-automation/docs/implementation-guide.md)
+- [Evidence Index](./project-8-enterprise-iam-automation/docs/evidence-index.md)
+- [PowerShell Scripts](./project-8-enterprise-iam-automation/scripts/)
+- [Audit Reports](./project-8-enterprise-iam-automation/reports/)
+- [Screenshot Evidence](./project-8-enterprise-iam-automation/screenshots/)
+- [Automated Tests](./project-8-enterprise-iam-automation/tests/)
+
+This non-production lab uses fictional employee identities.
+The publication package includes redacted original screenshots
+and reconstructed scripts and example reports.
+The published offline audit tests were independently rerun
+successfully on December 23, 2026. Separate verification of
+the reconstructed live Graph runner remains outstanding.
+
+---
+
 
 ## Supporting AWS Security Labs
 
