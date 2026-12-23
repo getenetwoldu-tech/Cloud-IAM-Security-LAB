@@ -75,3 +75,17 @@ No tenant connection, paid subscription or Graph credentials are needed for thes
 ## Author
 
 Getenet Woldu — Cloud Support | Identity & Access Management | Cloud Security
+
+## Published Audit Logic Verification
+
+Validated on December 23, 2026, from a fresh GitHub clone.
+
+- Offline tests passed: 6/6
+- Tests failed: 0
+- Testing mode: Offline synthetic data
+- Live directory changes: None
+- Project files preserved: 30/30
+
+The published offline audit logic passed all six tests.
+Separate live Graph runner verification remains outstanding.
+
