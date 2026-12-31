@@ -407,6 +407,49 @@ the reconstructed live Graph runner remains outstanding.
 ---
 
 
+
+## Project 9 — Cloud Security Detection & Incident Response
+
+**Status:** Completed offline lab
+
+**Technologies:** AWS CloudTrail, AWS IAM, Python, JSON, CSV, Git
+
+Developed an offline security detection workflow to analyze
+AWS CloudTrail management events, identify privileged access
+activity, classify security alerts, and document incident
+response recommendations.
+
+### Validated Results
+
+| Metric | Result |
+|---|---:|
+| CloudTrail records processed | 5,878 |
+| Duplicate records excluded | 2,939 |
+| Unique events analyzed | 2,939 |
+| Observed security findings | 32 |
+| Detection rules | 7 |
+| Successful root logins using MFA | 14 of 14 |
+| Automated tests passed | 20 of 20 |
+| Edited evidence screenshots | 26 |
+
+### Skills Demonstrated
+
+- AWS CloudTrail log analysis
+- IAM and privileged access auditing
+- Python security automation
+- Security alert detection and classification
+- Incident response and preliminary triage
+- Evidence sanitization and deduplication
+- Automated testing and technical documentation
+
+Findings represent rule-based alerts, not confirmed security
+incidents. Authorization verification remains outstanding.
+No live remediation was performed.
+
+[View Complete Project 9](./project-9-cloud-security-detection-response/)
+
+---
+
 ## Supporting AWS Security Labs
 
 | Project | Technologies and Focus | Status |
