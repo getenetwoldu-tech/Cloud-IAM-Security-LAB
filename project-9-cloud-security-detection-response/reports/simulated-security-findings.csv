@@ -1,0 +1,12 @@
+record_id,rule_id,severity,event_name,identity_type,mfa_used,outcome,finding
+1,IAM-001,HIGH,ConsoleLogin,Root,Yes,Success,Successful root account login
+2,IAM-002,HIGH,ConsoleLogin,IAMUser,No,Success,Successful login without MFA
+3,IAM-003,MEDIUM,ConsoleLogin,IAMUser,Unknown,Failure,Failed console login
+4,IAM-004,HIGH,AttachRolePolicy,IAMUser,Yes,NoErrorReported,IAM configuration change or attempt
+5,IAM-005,HIGH,CreateAccessKey,IAMUser,Yes,NoErrorReported,Access key creation or attempt
+6,LOG-001,CRITICAL,StopLogging,IAMUser,Yes,NoErrorReported,CloudTrail logging change or attempt
+7,SEC-001,HIGH,AuthorizeSecurityGroupIngress,AssumedRole,Yes,NoErrorReported,Network or storage access change or attempt
+9,IAM-001,HIGH,ConsoleLogin,Root,No,Success,Successful root account login
+9,IAM-002,HIGH,ConsoleLogin,Root,No,Success,Successful login without MFA
+10,IAM-004,MEDIUM,AttachRolePolicy,IAMUser,Yes,ErrorReported,IAM configuration change or attempt
+11,LOG-001,HIGH,DeleteTrail,IAMUser,Yes,ErrorReported,CloudTrail logging change or attempt

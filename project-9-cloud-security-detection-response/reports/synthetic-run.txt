@@ -1,0 +1,22 @@
+PROJECT 9 - CLOUD SECURITY DETECTION ENGINE
+Unique events analyzed: 13
+Security findings: 11
+Events flagged: 10
+CRITICAL: 1
+HIGH: 8
+MEDIUM: 2
+LOW: 0
+
+DETECTION RULE SUMMARY
+IAM-001: 2
+IAM-002: 2
+IAM-003: 1
+IAM-004: 2
+IAM-005: 1
+LOG-001: 2
+SEC-001: 1
+
+Report: simulated-security-findings.csv
+Mode: Offline read-only analysis
+AWS resources modified: None
+Detection execution: COMPLETE

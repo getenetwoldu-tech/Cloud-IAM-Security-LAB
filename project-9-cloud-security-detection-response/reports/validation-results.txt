@@ -1,0 +1,25 @@
+test_allowlist_and_deduplication (test_sanitization.TestSanitization.test_allowlist_and_deduplication) ... ok
+test_conflict_is_rejected (test_sanitization.TestSanitization.test_conflict_is_rejected) ... ok
+test_missing_id_is_rejected (test_sanitization.TestSanitization.test_missing_id_is_rejected) ... ok
+test_unknown_mfa_preserved_as_unknown (test_sanitization.TestSanitization.test_unknown_mfa_preserved_as_unknown) ... ok
+test_01_root_login (test_security_detection.TestSecurityDetection.test_01_root_login) ... ok
+test_02_login_without_mfa (test_security_detection.TestSecurityDetection.test_02_login_without_mfa) ... ok
+test_03_failed_login (test_security_detection.TestSecurityDetection.test_03_failed_login) ... ok
+test_04_iam_policy_change (test_security_detection.TestSecurityDetection.test_04_iam_policy_change) ... ok
+test_05_access_key_creation (test_security_detection.TestSecurityDetection.test_05_access_key_creation) ... ok
+test_06_cloudtrail_logging_change (test_security_detection.TestSecurityDetection.test_06_cloudtrail_logging_change) ... ok
+test_07_network_security_change (test_security_detection.TestSecurityDetection.test_07_network_security_change) ... ok
+test_08_normal_mfa_login (test_security_detection.TestSecurityDetection.test_08_normal_mfa_login) ... ok
+test_09_multiple_findings (test_security_detection.TestSecurityDetection.test_09_multiple_findings) ... ok
+test_10_failed_policy_change (test_security_detection.TestSecurityDetection.test_10_failed_policy_change) ... ok
+test_11_failed_trail_deletion (test_security_detection.TestSecurityDetection.test_11_failed_trail_deletion) ... ok
+test_12_unknown_mfa_not_assumed_missing (test_security_detection.TestSecurityDetection.test_12_unknown_mfa_not_assumed_missing) ... ok
+test_13_unmatched_event (test_security_detection.TestSecurityDetection.test_13_unmatched_event) ... ok
+test_14_total_findings (test_security_detection.TestSecurityDetection.test_14_total_findings) ... ok
+test_15_severity_distribution (test_security_detection.TestSecurityDetection.test_15_severity_distribution) ... ok
+test_16_all_detection_rules (test_security_detection.TestSecurityDetection.test_16_all_detection_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.002s
+
+OK

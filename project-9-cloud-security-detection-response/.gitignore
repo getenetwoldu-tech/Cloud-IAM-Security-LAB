@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.aws/
+.DS_Store
+cloudtrail-events-*.json
+cloudtrail-sanitized.json
+security-findings.csv
