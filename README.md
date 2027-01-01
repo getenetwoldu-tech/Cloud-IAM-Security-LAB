@@ -17,6 +17,7 @@ These projects demonstrate practical experience with AWS IAM, Microsoft Entra ID
 | [01 – AWS IAM, Least Privilege & CloudTrail](./project-1-aws-iam/) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Completed |
 | [02 – Harbor View: AWS Cloud Infrastructure & High Availability](./project-2-harbor-view/) | VPC, EC2, RDS, ALB, Auto Scaling, SSM, CloudWatch | ✅ Completed |
 | [03 – AWS Security Resource Reporter](./project-3-aws-security-resource-reporter/) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
+| [04 – AWS IAM Federation with Microsoft Entra ID](./project-4-aws-entra-saml-federation/) | AWS IAM, Microsoft Entra ID, SAML 2.0, SSO, STS, Least Privilege, CloudTrail | ✅ Completed |
 | [06 – Enterprise Identity Lifecycle Management](./project-6-azure-identity-lifecycle-management/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Joiner–Mover–Leaver, Audit Logs | ✅ Core lab completed |
 | [07 – Microsoft Entra Enterprise SSO & Authentication Management](./project-7-azure-enterprise-sso/) | Microsoft Entra ID, SAML 2.0, SSO, MFA, Application Assignments, Authentication Troubleshooting | ✅ Core lab completed |
 | [08 – Enterprise IAM Automation & Access Auditing](./project-8-enterprise-iam-automation/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Access Auditing, Identity Governance, CSV Reporting, Automated Testing | ✅ Completed |
@@ -152,6 +153,53 @@ Develop an automated AWS resource reporting solution to improve operational visi
 - CloudWatch Logs
 - Cloud operations automation
 - API-based resource inventory
+
+---
+
+## Project 04 — AWS IAM Federation with Microsoft Entra ID
+
+[View Project Documentation](./project-4-aws-entra-saml-federation/)
+
+### Project Overview
+
+Implemented secure cross-cloud identity federation between Microsoft Entra ID and AWS IAM using SAML 2.0, single sign-on and temporary role-based access.
+
+### Implementation
+
+- Configured Microsoft Entra enterprise SAML application.
+- Established AWS IAM SAML provider and trust policy.
+- Created federated EC2 read-only IAM role.
+- Configured SAML claims and application assignment.
+- Validated successful federated AWS console authentication.
+- Enforced and verified 15-minute temporary sessions.
+- Validated least-privilege permissions using IAM Policy Simulator.
+- Correlated AWS CloudTrail and Entra sign-in logs.
+
+### Validation Results
+
+| Security Test | Result |
+|---|---|
+| Federated SSO | ✅ Successful |
+| DescribeInstances | ✅ Allowed in simulation |
+| DescribeSecurityGroups | ✅ Allowed in simulation |
+| RunInstances | ✅ Denied in simulation |
+| StopInstances | ✅ Denied in simulation |
+| TerminateInstances | ✅ Denied in simulation |
+| Temporary session | ✅ 15 minutes |
+| Cross-cloud audit correlation | ✅ Verified |
+
+### Project Evidence
+
+- [Architecture](./project-4-aws-entra-saml-federation/architecture/architecture.md)
+- [Implementation Guide](./project-4-aws-entra-saml-federation/docs/implementation-guide.md)
+- [SAML Claim Mapping](./project-4-aws-entra-saml-federation/docs/saml-claim-mapping.md)
+- [IAM Trust Policy](./project-4-aws-entra-saml-federation/policies/saml-role-trust-policy.json)
+- [Validation Results](./project-4-aws-entra-saml-federation/reports/validation-results.md)
+- [28 Sanitized Screenshots](./project-4-aws-entra-saml-federation/screenshots/)
+
+### Skills Demonstrated
+
+AWS IAM, Microsoft Entra ID, SAML 2.0, SSO, AWS STS, RBAC, least privilege, identity federation and security auditing.
 
 ---
 

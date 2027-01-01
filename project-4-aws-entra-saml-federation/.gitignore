@@ -1,0 +1,17 @@
+# Private source evidence and credential exports
+private/
+raw/
+originals/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.xml
+*.har
+*.zip
+*credentials*
+*session-token*
+*raw-cloudtrail*
+.DS_Store
