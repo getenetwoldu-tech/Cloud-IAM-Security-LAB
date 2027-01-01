@@ -520,6 +520,9 @@ Individual project documentation includes implementation results, troubleshootin
 | Flagship projects | 8 |
 | Supporting AWS security labs | 3 |
 | Total published project folders | 11 |
+| Project 8 PowerShell offline tests | 6/6 passed |
+| Project 9 Python offline tests | 20/20 passed |
+| Total automated offline tests | 26/26 passed |
 | Simulated IAM authorization tests | 9/9 passed |
 | CloudTrail management events investigated | 6 |
 | Fictional Entra ID employee identities | 8 |
