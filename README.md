@@ -21,7 +21,7 @@ These projects demonstrate practical experience with AWS IAM, Microsoft Entra ID
 | [06 – Enterprise Identity Lifecycle Management](./project-6-azure-identity-lifecycle-management/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Joiner–Mover–Leaver, Audit Logs | ✅ Core lab completed |
 | [07 – Microsoft Entra Enterprise SSO & Authentication Management](./project-7-azure-enterprise-sso/) | Microsoft Entra ID, SAML 2.0, SSO, MFA, Application Assignments, Authentication Troubleshooting | ✅ Core lab completed |
 | [08 – Enterprise IAM Automation & Access Auditing](./project-8-enterprise-iam-automation/) | Microsoft Entra ID, Microsoft Graph, PowerShell, Access Auditing, Identity Governance, CSV Reporting, Automated Testing | ✅ Completed |
-| [09 – Cloud Security Detection & Incident Response](./project-9-cloud-security-detection-response/) | AWS CloudTrail, IAM, Python, Security Monitoring, Incident Response, Automated Testing | ✅ Completed offline lab |
+| [09 – Cloud Security Detection & Incident Response](./project-9-cloud-security-detection-response/) | AWS CloudTrail, IAM, Python, Security Monitoring, Incident Response, Automated Testing | ✅ Completed – Tested & Validated |
 
 ## Implementation and Validation Results
 
